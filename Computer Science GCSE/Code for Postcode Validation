@@ -1,0 +1,6 @@
+print ("Please enter postcode")
+postcode = input ("Enter  postcode")
+while len(postcode)<6 or len (postcode)>8:
+    print ("invalid postcode")
+    postcode = input ("Enter postcode")
+print ("Postcode is valid")
