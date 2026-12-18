@@ -1,0 +1,5 @@
+num_cats = int(input("Enter numbers of cats"))
+num_days = int(input("Enter numbers of days walked"))
+num_walks = int(input("Enter numbers of walks"))
+total_walks = num_cats*num_days*num_walks
+print("The total number of walks is:",total_walks)
